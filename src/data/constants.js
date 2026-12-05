@@ -1,11 +1,11 @@
 export const Bio = {
   name: "Girish Hakki",
-  roles: ["Data & AI Engineer", "DevOps Engineer"],
+  roles: ["DevOps Engineer", "Exploring Data & AI"],
   description:
     "Motivated and versatile individual, always eager to take on new challenges. With a passion for learning I am dedicated to delivering high-quality results. With a positive attitude and a growth mindset, I am ready to make a meaningful contribution and achieve great things.",
   github: "https://github.com/GirishHakki",
   resume:
-    "https://drive.google.com/file/d/1IpO0zCd9TVXedW6v84DgSpX6fEel2DjQ/view?usp=drive_link",
+    "https://drive.google.com/file/d/1rvQ7J_86MgaDI-3pmVi5trOGFmWWMw9v/view?usp=sharing",
   linkedin: "https://www.linkedin.com/in/girish-hakki/",
   twitter: "https://twitter.com/girish_rh",
   insta: "https://www.instagram.com/girish_hakki/",
@@ -13,55 +13,55 @@ export const Bio = {
 };
 
 export const skills = [
-  {
-    title: "Frontend",
-    skills: [
+  // {
+  //   title: "Frontend",
+  //   skills: [
       
-      {
-        name: "HTML",
-        image: "https://www.w3.org/html/logo/badge/html5-badge-h-solo.png",
-      },
-      {
-        name: "CSS",
-        image:
-          "https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg",
-      },
-      {
-        name: "JS (Basic)",
-        image:
-          "https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png",
-      },
-      {
-        name: "Bootstrap",
-        image:
-          "https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png",
-      },
+  //     {
+  //       name: "HTML",
+  //       image: "https://www.w3.org/html/logo/badge/html5-badge-h-solo.png",
+  //     },
+  //     {
+  //       name: "CSS",
+  //       image:
+  //         "https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg",
+  //     },
+  //     {
+  //       name: "JS (Basic)",
+  //       image:
+  //         "https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png",
+  //     },
+  //     {
+  //       name: "Bootstrap",
+  //       image:
+  //         "https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png",
+  //     },
       
-    ],
-  },
-  {
-    title: "Backend",
-    skills: [
-      {
-        name: "Python",
-        image:
-          "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
-      },
+  //   ],
+  // },
+  // {
+  //   title: "Backend",
+  //   skills: [
+  //     {
+  //       name: "Python",
+  //       image:
+  //         "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+  //     },
       
-      {
-        name: "Django",
-        image:
-          "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlFFyY16N5NRhzoG24RqB7x8Ok2t8Bdgs-tuMsOBXS2Q&s",
-      },
+  //     {
+  //       name: "Django",
+  //       image:
+  //         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlFFyY16N5NRhzoG24RqB7x8Ok2t8Bdgs-tuMsOBXS2Q&s",
+  //     },
       
-      {
-        name: "GitHub",
-        image:
-          "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
-      },
+  //     {
+  //       name: "GitHub",
+  //       image:
+  //         "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
+  //     },
       
-    ],
-  },
+  //   ],
+  // },
   {
     title: "DevOps",
     skills: [
@@ -69,6 +69,16 @@ export const skills = [
         name: "AWS",
         image:
           "https://download.logo.wine/logo/Amazon_Web_Services/Amazon_Web_Services-Logo.wine.png",
+      },
+      {
+        name: "Azure",
+        image:
+          "https://swimburger.net/media/ppnn3pcl/azure.png",
+      },
+      {
+        name: "Python",
+        image:
+          "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
       },
       
       {
@@ -105,65 +115,72 @@ export const skills = [
         image:
           "https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg",
       },
-    ],
-  },
-  
-  
-  {
-    title: "Data Engineer",
-    skills: [
-      {
-        name: "Excel",
-        image:
-          "excellogo.png",
-      },
-      
-      {
-        name: "Power BI",
-        image:
-          "powerbi.png",
-      },
       {
         name: "MySQL",
         image:
           "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg",
       },
       {
-        name: "Azure",
+        name: "Power BI",
         image:
-          "https://swimburger.net/media/ppnn3pcl/azure.png",
+          "powerbi.png",
       },
-      {
-        name: "Databricks",
-        image:
-          "https://upload.wikimedia.org/wikipedia/commons/6/63/Databricks_Logo.png",
-      },
-      {
-        name: "PySpark",
-        image:
-          "https://upload.wikimedia.org/wikipedia/commons/f/f3/Apache_Spark_logo.svg",
-      },
-      
-      
     ],
   },
+  
+  
+  // {
+  //   title: "Data Engineer",
+  //   skills: [
+  //     {
+  //       name: "Excel",
+  //       image:
+  //         "excellogo.png",
+  //     },
+      
+  //     {
+  //       name: "Power BI",
+  //       image:
+  //         "powerbi.png",
+  //     },
+  //     {
+  //       name: "MySQL",
+  //       image:
+  //         "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg",
+  //     },
+  //     {
+  //       name: "Azure",
+  //       image:
+  //         "https://swimburger.net/media/ppnn3pcl/azure.png",
+  //     },
+  //     {
+  //       name: "Databricks",
+  //       image:
+  //         "https://upload.wikimedia.org/wikipedia/commons/6/63/Databricks_Logo.png",
+  //     },
+  //     {
+  //       name: "PySpark",
+  //       image:
+  //         "https://upload.wikimedia.org/wikipedia/commons/f/f3/Apache_Spark_logo.svg",
+  //     },
+      
+      
+  //   ],
+  // },
 ];
 
 export const experiences = [
   {
     id: 0,
     // img: "",
-    role: "AI Data Engineer",
+    role: "DevOps Engineer",
     company: "Tata Consultancy Services",
-    date: "Jan 2022 - Present",
+    date: "Jan 2022 - Nov 2023",
     desc: "Implemented infrastructure provisioning and configuration automation using Ansible to reduce manual effort and improve deployment consistency. Built and managed containerized applications using Docker and Kubernetes to optimize scalability and resource utilization. Leveraged Splunk for centralized logging and real-time monitoring to enhance system visibility and security. Performed Linux system administration and developed Python scripts for task automation, improving operational efficiency. Actively troubleshot and resolved production issues, minimizing downtime and contributing to infrastructure best practices and standards",
     skills: [
       "Docker",
       "Linux",
       "AWS",
-      "Azure",
-      "PySpark",
-      "ADF",
       "Kubernetes",
       "SQL",
       "Jenkins",
@@ -244,23 +261,23 @@ export const certificates = [
 ];
 
 export const projects = [
-  {
-    id: 11,
-    title: "W3Schools Clone",
-    // date: "Jan 2024 - Dec 2023",
-    description:
-      "I've developed a user-friendly app inspired by W3Schools, complete with helpful notes, references, and curated YouTube channels. Let's make the most of this resource!",
-    image: "s1.png",
-    tags: [
-      "HTML",
-      "CSS",
-      "JavaScript",
+  // {
+  //   id: 11,
+  //   title: "W3Schools Clone",
+  //   // date: "Jan 2024 - Dec 2023",
+  //   description:
+  //     "I've developed a user-friendly app inspired by W3Schools, complete with helpful notes, references, and curated YouTube channels. Let's make the most of this resource!",
+  //   image: "s1.png",
+  //   tags: [
+  //     "HTML",
+  //     "CSS",
+  //     "JavaScript",
       
-    ],
-    category: "web app",
-    github: "https://github.com/GirishHakki/w3SchoolClone",
-    webapp: "https://w3schoolcloning.netlify.app/",
-  },
+  //   ],
+  //   category: "web app",
+  //   github: "https://github.com/GirishHakki/w3SchoolClone",
+  //   webapp: "https://w3schoolcloning.netlify.app/",
+  // },
   {
     id: 0,
     title: "Hakki Layout",
@@ -331,18 +348,18 @@ export const projects = [
     webapp: "https://github.com/GirishHakki/hotstar-kubernetes.git",
   },
   
-  {
-    id: 5,
-    title: "Todo Web App",
-    // date: "Jun 2021",
-    description:
-      "Crafted a streamlined to-do app to effortlessly manage daily tasks. Seamlessly add, customize, and track activities. Stay organized with personalized task creation and modification features. Ensure nothing slips through the cracks and receive timely notifications to stay on top of your schedule.",
-    image: "todo1.png",
-    tags: ["HTML", "CSS", "Bootstrap", "Local Storage", "AWS Auth", "JS"],
-    category: "web app",
-    github: "https://github.com/GirishHakki/ToDo-List",
-    webapp: "https://girish-todo-js.netlify.app/",
-  },
+  // {
+  //   id: 5,
+  //   title: "Todo Web App",
+  //   // date: "Jun 2021",
+  //   description:
+  //     "Crafted a streamlined to-do app to effortlessly manage daily tasks. Seamlessly add, customize, and track activities. Stay organized with personalized task creation and modification features. Ensure nothing slips through the cracks and receive timely notifications to stay on top of your schedule.",
+  //   image: "todo1.png",
+  //   tags: ["HTML", "CSS", "Bootstrap", "Local Storage", "AWS Auth", "JS"],
+  //   category: "web app",
+  //   github: "https://github.com/GirishHakki/ToDo-List",
+  //   webapp: "https://girish-todo-js.netlify.app/",
+  // },
   
   {
     id: 7,
